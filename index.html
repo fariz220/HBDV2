@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Selamat Ulang Tahun Mahyaaa 🎉</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#f7f8fc;
+  --card:#ffffffcc;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --primary:#7c3aed;
+  --primary2:#a78bfa;
+  --accent:#f9a8d4;
+  --shadow:0 18px 40px rgba(124,58,237,.12);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(167,139,250,.18), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(249,168,212,.16), transparent 28%),
+    var(--bg);
+  color:var(--text);
+  overflow-x:hidden;
+}
+
+.container{
+  width:min(1100px,92%);
+  margin:auto;
+}
+
+.bg-shape{
+  position:fixed;
+  border-radius:50%;
+  filter:blur(50px);
+  opacity:.25;
+  z-index:-1;
+}
+.shape1{
+  width:220px;height:220px;
+  background:#c4b5fd;
+  top:-60px;left:-60px;
+}
+.shape2{
+  width:260px;height:260px;
+  background:#f9a8d4;
+  bottom:-80px;right:-80px;
+}
+
+.hero{
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  padding:40px 0;
+}
+
+.hero-card{
+  width:100%;
+  background:var(--card);
+  border:1px solid rgba(255,255,255,.6);
+  backdrop-filter:blur(16px);
+  border-radius:36px;
+  padding:52px 36px;
+  box-shadow:var(--shadow);
+  text-align:center;
+}
+
+.badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 18px;
+  border-radius:999px;
+  background:#ede9fe;
+  color:var(--primary);
+  font-weight:600;
+  font-size:14px;
+  margin-bottom:24px;
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(52px,9vw,96px);
+  line-height:1;
+  margin-bottom:18px;
+  color:#2b1b55;
+}
+
+.hero h2{
+  font-size:clamp(22px,4vw,36px);
+  color:var(--primary);
+  margin-bottom:18px;
+}
+
+.hero p{
+  max-width:720px;
+  margin:auto;
+  color:var(--muted);
+  line-height:1.9;
+  font-size:18px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:28px;
+  padding:15px 26px;
+  border-radius:18px;
+  background:linear-gradient(135deg,var(--primary),var(--primary2));
+  color:white;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow:0 12px 28px rgba(124,58,237,.24);
+  transition:.25s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+
+.section{padding:88px 0}
+
+.section-title{
+  text-align:center;
+  font-size:38px;
+  margin-bottom:12px;
+  color:#2b1b55;
+}
+
+.section-sub{
+  text-align:center;
+  color:var(--muted);
+  max-width:700px;
+  margin:0 auto 34px;
+  line-height:1.8;
+}
+
+.wishes{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+
+.wish{
+  background:white;
+  border-radius:28px;
+  padding:28px 22px;
+  text-align:center;
+  box-shadow:var(--shadow);
+}
+
+.wish .emoji{
+  font-size:38px;
+  margin-bottom:14px;
+}
+
+.wish h4{
+  margin-bottom:10px;
+  color:#312e81;
+}
+
+.wish p{
+  color:var(--muted);
+  line-height:1.8;
+}
+
+.letter{
+  background:white;
+  border-radius:32px;
+  padding:38px;
+  box-shadow:var(--shadow);
+  line-height:1.95;
+}
+
+.letter h3{
+  font-size:32px;
+  margin-bottom:18px;
+  color:#312e81;
+  font-family:'Playfair Display',serif;
+}
+
+.quote{
+  background:linear-gradient(135deg,#ede9fe,#fdf2f8);
+  border-radius:36px;
+  padding:64px 24px;
+  text-align:center;
+  box-shadow:var(--shadow);
+}
+
+.quote p{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(32px,5vw,54px);
+  line-height:1.4;
+  color:#312e81;
+}
+
+footer{
+  text-align:center;
+  padding:84px 0 60px;
+}
+
+footer h3{
+  font-size:44px;
+  color:#2b1b55;
+  margin-bottom:10px;
+  font-family:'Playfair Display',serif;
+}
+
+footer p{
+  color:var(--muted);
+  line-height:1.8;
+}
+
+@media (max-width:860px){
+  .wishes{grid-template-columns:1fr}
+}
+
+@media (max-width:640px){
+  .hero-card{padding:34px 22px}
+  .section{padding:72px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="bg-shape shape1"></div>
+<div class="bg-shape shape2"></div>
+
+<div class="container">
+
+  <section class="hero">
+    <div class="hero-card">
+      <div class="badge">🎂 Hari Spesialmu</div>
+
+      <h1>Happy Birthday</h1>
+      <h2>Untukmu may Hebat 🎉</h2>
+
+      <p>
+        Selamat ulang tahun may! Semoga hari ini menjadi awal dari tahun yang penuh
+        kebahagiaan, kesehatan, semangat baru, dan banyak hal baik yang datang
+        dalam hidupmu. Tetap jadi pribadi yang ceria, baik, dan menginspirasi
+        orang-orang di sekitarmu.
+      </p>
+
+      <a href="#pesan" class="btn">💌 Lihat Pesan Ulang Tahun</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Doa dan Harapan ✨</h2>
+    <p class="section-sub">Semoga semua hal baik selalu menyertaimu.</p>
+
+    <div class="wishes">
+      <div class="wish">
+        <div class="emoji">🌸</div>
+        <h4>Bahagia Selalu</h4>
+        <p>Semoga senyummu selalu hadir setiap hari dan membawa kebahagiaan.</p>
+      </div>
+
+      <div class="wish">
+        <div class="emoji">📚</div>
+        <h4>Sukses dalam Impian</h4>
+        <p>Semoga semua cita-cita dan rencana baikmu dipermudah jalannya.</p>
+      </div>
+
+      <div class="wish">
+        <div class="emoji">🌟</div>
+        <h4>Tetap Bersinar</h4>
+        <p>Jangan pernah ragu pada dirimu sendiri, karena kamu luar biasa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pesan">
+    <h2 class="section-title">Pesan Ulang Tahun 💌</h2>
+
+    <div class="letter">
+      <h3>Untukmu yang Istimewa</h3>
+
+      <p>
+        Selamat ulang tahun may! Terima kasih sudah menjadi TEMAN yang baik dan
+        menyenangkan
+      </p>
+
+      <p>
+        Semoga di usia yang baru ini kamu semakin percaya diri, semakin kuat
+        menghadapi tantangan, dan semakin dekat dengan semua impian yang kamu
+        inginkan.
+      </p>
+
+      <p>
+        Semoga tahun ini menjadi salah satu tahun terbaik dalam hidupmu. 🎂✨
+      </p>
+
+      <p style="margin-top:18px;font-weight:600;color:#312e81">
+        — Dari Salman gantenggg rrraawrr
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="quote">
+      <p>
+        “Semoga langkahmu selalu dipenuhi keberanian,
+        harimu dipenuhi kebahagiaan,
+        dan hidupmu dipenuhi orang-orang baik.”
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <h3>Happy Birthday 🎂</h3>
+    <p>Semoga tahun ini membawa lebih banyak tawa dan keberhasilan untukmu.</p>
+  </footer>
+
+</div>
+
+</body>
+  </html>
